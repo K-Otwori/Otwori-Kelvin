@@ -1,4 +1,4 @@
-Hey there
+Hey there,
 I'm Kelvin a data analyst based in Sydney.
 I use data to solve problems, spot trends, and help people make informed decisions.
 I do well with tasks that need careful thinking, accuracy, and problem-solving.
